@@ -2,211 +2,175 @@
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
   <title>Objetivos Futuros</title>
 
-  <!-- Fonte -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  >
 
   <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
     }
 
-    body {
-      font-family: "Poppins", sans-serif;
-      background: linear-gradient(135deg, #0f172a, #111827);
-      color: white;
-      min-height: 100vh;
-      padding: 40px 20px;
+    body{
+      font-family:'Poppins', sans-serif;
+      min-height:100vh;
+      background:
+        radial-gradient(circle at top, #1e293b 0%, #0f172a 45%, #020617 100%);
+      color:white;
+      padding:40px 20px;
     }
 
-    .container {
-      max-width: 1200px;
-      margin: auto;
+    .container{
+      max-width:1200px;
+      margin:auto;
     }
 
-    h1 {
-      text-align: center;
-      font-size: 3rem;
-      margin-bottom: 50px;
-      font-weight: 700;
+    h1{
+      text-align:center;
+      margin-bottom:50px;
+      font-size:clamp(2rem, 5vw, 3.5rem);
+      font-weight:700;
     }
 
-    .goals {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-      gap: 25px;
+    .goals{
+      display:grid;
+      grid-template-columns:repeat(auto-fit, minmax(260px,1fr));
+      gap:25px;
     }
 
-    .card {
-      background: rgba(255,255,255,0.08);
-      border: 1px solid rgba(255,255,255,0.1);
-      border-radius: 20px;
-      padding: 25px;
-      backdrop-filter: blur(10px);
-      transition: 0.3s;
-      box-shadow: 0 8px 30px rgba(0,0,0,0.3);
+    .card{
+      background:rgba(255,255,255,0.08);
+      border:1px solid rgba(255,255,255,0.1);
+      border-radius:24px;
+      padding:28px;
+      backdrop-filter:blur(12px);
+      transition:0.3s ease;
+      box-shadow:0 10px 30px rgba(0,0,0,0.35);
     }
 
-    .card:hover {
-      transform: translateY(-5px);
-      border-color: #38bdf8;
+    .card:hover{
+      transform:translateY(-6px);
+      border-color:#38bdf8;
     }
 
-    .card h2 {
-      margin-bottom: 15px;
-      font-size: 1.5rem;
-      color: #38bdf8;
+    .card h2{
+      font-size:1.5rem;
+      margin-bottom:12px;
+      color:#38bdf8;
     }
 
-    .deadline {
-      font-size: 0.95rem;
-      color: #cbd5e1;
-      margin-bottom: 20px;
+    .deadline{
+      color:#cbd5e1;
+      margin-bottom:20px;
+      font-size:0.95rem;
     }
 
-    .timer {
-      font-size: 1.3rem;
-      font-weight: 600;
-      line-height: 1.8;
+    .timer{
+      display:flex;
+      gap:10px;
+      flex-wrap:wrap;
     }
 
-    .finished {
-      color: #22c55e;
-      font-weight: bold;<!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Objetivos Futuros</title>
-
-  <!-- Fonte -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
-
-  <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
+    .time-box{
+      background:rgba(255,255,255,0.08);
+      padding:12px;
+      border-radius:14px;
+      min-width:75px;
+      text-align:center;
+      flex:1;
     }
 
-    body {
-      font-family: "Poppins", sans-serif;
-      background: linear-gradient(135deg, #0f172a, #111827);
-      color: white;
-      min-height: 100vh;
-      padding: 40px 20px;
+    .time-value{
+      display:block;
+      font-size:1.4rem;
+      font-weight:700;
+      color:#ffffff;
     }
 
-    .container {
-      max-width: 1200px;
-      margin: auto;
+    .time-label{
+      font-size:0.8rem;
+      color:#94a3b8;
+      margin-top:4px;
     }
 
-    h1 {
-      text-align: center;
-      font-size: 3rem;
-      margin-bottom: 50px;
-      font-weight: 700;
+    .finished{
+      color:#22c55e;
+      font-size:1.1rem;
+      font-weight:700;
     }
 
-    .goals {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-      gap: 25px;
+    footer{
+      text-align:center;
+      margin-top:50px;
+      color:#94a3b8;
+      font-size:0.9rem;
     }
 
-    .card {
-      background: rgba(255,255,255,0.08);
-      border: 1px solid rgba(255,255,255,0.1);
-      border-radius: 20px;
-      padding: 25px;
-      backdrop-filter: blur(10px);
-      transition: 0.3s;
-      box-shadow: 0 8px 30px rgba(0,0,0,0.3);
-    }
+    @media (max-width:600px){
 
-    .card:hover {
-      transform: translateY(-5px);
-      border-color: #38bdf8;
-    }
-
-    .card h2 {
-      margin-bottom: 15px;
-      font-size: 1.5rem;
-      color: #38bdf8;
-    }
-
-    .deadline {
-      font-size: 0.95rem;
-      color: #cbd5e1;
-      margin-bottom: 20px;
-    }
-
-    .timer {
-      font-size: 1.3rem;
-      font-weight: 600;
-      line-height: 1.8;
-    }
-
-    .finished {
-      color: #22c55e;
-      font-weight: bold;
-    }
-
-    footer {
-      text-align: center;
-      margin-top: 50px;
-      color: #94a3b8;
-      font-size: 0.9rem;
-    }
-
-    @media(max-width: 600px) {
-      h1 {
-        font-size: 2rem;
+      .timer{
+        flex-direction:column;
       }
 
-      .timer {
-        font-size: 1.1rem;
+      .time-box{
+        width:100%;
       }
+
     }
   </style>
 </head>
+
 <body>
 
   <div class="container">
+
     <h1>🚀 Meus Objetivos Futuros</h1>
 
     <div class="goals">
 
       <div class="card">
         <h2>Comprar um carro</h2>
-        <div class="deadline">Prazo: 31/12/2026</div>
+        <div class="deadline">
+          Prazo: 31/12/2026
+        </div>
+
         <div class="timer" id="timer1"></div>
       </div>
 
       <div class="card">
         <h2>Viajar para o Japão</h2>
-        <div class="deadline">Prazo: 01/07/2027</div>
+        <div class="deadline">
+          Prazo: 01/07/2027
+        </div>
+
         <div class="timer" id="timer2"></div>
       </div>
 
       <div class="card">
         <h2>Construir minha empresa</h2>
-        <div class="deadline">Prazo: 15/03/2028</div>
+        <div class="deadline">
+          Prazo: 15/03/2028
+        </div>
+
         <div class="timer" id="timer3"></div>
       </div>
 
       <div class="card">
         <h2>Comprar minha casa</h2>
-        <div class="deadline">Prazo: 20/10/2029</div>
+        <div class="deadline">
+          Prazo: 20/10/2029
+        </div>
+
         <div class="timer" id="timer4"></div>
       </div>
 
@@ -215,52 +179,82 @@
     <footer>
       Atualização automática em tempo real ⏱️
     </footer>
+
   </div>
 
   <script>
+
     const goals = [
       {
         id: "timer1",
-        date: "2026-12-31T23:59:59"
+        targetDate: new Date(2026, 11, 31, 23, 59, 59)
       },
       {
         id: "timer2",
-        date: "2027-07-01T00:00:00"
+        targetDate: new Date(2027, 6, 1, 0, 0, 0)
       },
       {
         id: "timer3",
-        date: "2028-03-15T00:00:00"
+        targetDate: new Date(2028, 2, 15, 0, 0, 0)
       },
       {
         id: "timer4",
-        date: "2029-10-20T00:00:00"
+        targetDate: new Date(2029, 9, 20, 0, 0, 0)
       }
     ];
 
-    function updateCountdown() {
+    function createTimeBox(value, label){
+      return `
+        <div class="time-box">
+          <span class="time-value">${value}</span>
+          <span class="time-label">${label}</span>
+        </div>
+      `;
+    }
+
+    function updateCountdown(){
+
       const now = new Date().getTime();
 
       goals.forEach(goal => {
-        const target = new Date(goal.date).getTime();
-        const distance = target - now;
+
+        const distance = goal.targetDate.getTime() - now;
 
         const element = document.getElementById(goal.id);
 
-        if (distance <= 0) {
-          element.innerHTML = "<span class='finished'>Objetivo alcançado 🎉</span>";
+        if(distance <= 0){
+
+          element.innerHTML = `
+            <div class="finished">
+              Objetivo alcançado 🎉
+            </div>
+          `;
+
           return;
         }
 
         const days = Math.floor(distance / (1000 * 60 * 60 * 24));
-        const hours = Math.floor((distance / (1000 * 60 * 60)) % 24);
-        const minutes = Math.floor((distance / (1000 * 60)) % 60);
-        const seconds = Math.floor((distance / 1000) % 60);
+
+        const hours = Math.floor(
+          (distance % (1000 * 60 * 60 * 24)) /
+          (1000 * 60 * 60)
+        );
+
+        const minutes = Math.floor(
+          (distance % (1000 * 60 * 60)) /
+          (1000 * 60)
+        );
+
+        const seconds = Math.floor(
+          (distance % (1000 * 60)) /
+          1000
+        );
 
         element.innerHTML = `
-          ${days} dias<br>
-          ${hours} horas<br>
-          ${minutes} minutos<br>
-          ${seconds} segundos
+          ${createTimeBox(days, "Dias")}
+          ${createTimeBox(hours, "Horas")}
+          ${createTimeBox(minutes, "Min")}
+          ${createTimeBox(seconds, "Seg")}
         `;
       });
     }
@@ -268,119 +262,7 @@
     updateCountdown();
 
     setInterval(updateCountdown, 1000);
-  </script>
 
-</body>
-</html>
-    }
-
-    footer {
-      text-align: center;
-      margin-top: 50px;
-      color: #94a3b8;
-      font-size: 0.9rem;
-    }
-
-    @media(max-width: 600px) {
-      h1 {
-        font-size: 2rem;
-      }
-
-      .timer {
-        font-size: 1.1rem;
-      }
-    }
-  </style>
-</head>
-<body>
-
-  <div class="container">
-    <h1>🚀 Meus Objetivos Futuros</h1>
-
-    <div class="goals">
-
-      <div class="card">
-        <h2>Comprar um carro</h2>
-        <div class="deadline">Prazo: 31/12/2026</div>
-        <div class="timer" id="timer1"></div>
-      </div>
-
-      <div class="card">
-        <h2>Viajar para o Japão</h2>
-        <div class="deadline">Prazo: 01/07/2027</div>
-        <div class="timer" id="timer2"></div>
-      </div>
-
-      <div class="card">
-        <h2>Construir minha empresa</h2>
-        <div class="deadline">Prazo: 15/03/2028</div>
-        <div class="timer" id="timer3"></div>
-      </div>
-
-      <div class="card">
-        <h2>Comprar minha casa</h2>
-        <div class="deadline">Prazo: 20/10/2029</div>
-        <div class="timer" id="timer4"></div>
-      </div>
-
-    </div>
-
-    <footer>
-      Atualização automática em tempo real ⏱️
-    </footer>
-  </div>
-
-  <script>
-    const goals = [
-      {
-        id: "timer1",
-        date: "2026-12-31T23:59:59"
-      },
-      {
-        id: "timer2",
-        date: "2027-07-01T00:00:00"
-      },
-      {
-        id: "timer3",
-        date: "2028-03-15T00:00:00"
-      },
-      {
-        id: "timer4",
-        date: "2029-10-20T00:00:00"
-      }
-    ];
-
-    function updateCountdown() {
-      const now = new Date().getTime();
-
-      goals.forEach(goal => {
-        const target = new Date(goal.date).getTime();
-        const distance = target - now;
-
-        const element = document.getElementById(goal.id);
-
-        if (distance <= 0) {
-          element.innerHTML = "<span class='finished'>Objetivo alcançado 🎉</span>";
-          return;
-        }
-
-        const days = Math.floor(distance / (1000 * 60 * 60 * 24));
-        const hours = Math.floor((distance / (1000 * 60 * 60)) % 24);
-        const minutes = Math.floor((distance / (1000 * 60)) % 60);
-        const seconds = Math.floor((distance / 1000) % 60);
-
-        element.innerHTML = `
-          ${days} dias<br>
-          ${hours} horas<br>
-          ${minutes} minutos<br>
-          ${seconds} segundos
-        `;
-      });
-    }
-
-    updateCountdown();
-
-    setInterval(updateCountdown, 1000);
   </script>
 
 </body>
